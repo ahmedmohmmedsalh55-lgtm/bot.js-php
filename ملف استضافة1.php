@@ -2,7 +2,7 @@
 
 $botToken = "8252765251:AAEkp5AZ7_4QChprvcMy3qTtZ8N9PxwsWLk";     
 $admin = "5802603356";       
-$apiURL = "https://api.telegram.org/bot$botToken/";
+$apiURL = "https://bot-js-php.onrender.com";
 
 $update = json_decode(file_get_contents("php://input"), true);
 $chat_id = $update['message']['chat']['id'] ?? null;
